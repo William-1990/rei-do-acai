@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rei do Açaí Litoral - Seu momento mais gostoso começa aqui!">
+    <title>Rei do Açaí Litoral | Sabor de verdade</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                <span class="logo-icon">♛</span>
+                <span>REI DO AÇAÍ <small>LITORAL</small></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+            <nav id="navMenu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Nossa história</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#contato">Contato</a>
+                <a class="nav-button" href="#cardapio">Peça agora ↗</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-shape"></div>
+
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">SEU MOMENTO MAIS GOSTOSO</span>
+                    <h1>O sabor que<br>reina no seu <span>dia!</span></h1>
+                    <p>Açaí cremoso, combinações incríveis e aquele sabor que dá vontade de repetir.</p>
+
+                    <div class="hero-actions">
+                        <a href="#cardapio" class="button button-primary">Conheça o cardápio ↗</a>
+                        <a href="#sobre" class="text-link">Conheça nossa loja</a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span>★</span>
+                        <div>
+                            <strong>Uma experiência deliciosa</strong>
+                            <small>Feita para quem ama açaí de verdade.</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1000&q=85"
+                        alt="Tigela de açaí com frutas">
+                    <div class="floating-card">
+                        <span>💜</span>
+                        <div><strong>É muito sabor!</strong><small>Experimente nossas combinações</small></div>
+                    </div>
+                    <div class="round-stamp">FEITO<br>COM<br>SABOR</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="container benefits-grid">
+                <div><span>🍇</span><strong>Açaí cremoso</strong><small>Uma experiência especial</small></div>
+                <div><span>🍓</span><strong>Combinações</strong><small>Do seu jeito</small></div>
+                <div><span>🥣</span><strong>Monte o seu</strong><small>Escolha seus adicionais</small></div>
+                <div><span>💜</span><strong>Feito com carinho</strong><small>Sabor em cada detalhe</small></div>
+            </div>
+        </section>
+
+        <section class="about section" id="sobre">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=900&q=85"
+                        alt="Açaí servido com frutas">
+                    <span class="image-label">PAIXÃO POR AÇAÍ</span>
+                </div>
+
+                <div class="about-text">
+                    <span class="eyebrow">MAIS QUE UM AÇAÍ</span>
+                    <h2>Um sabor que conquista <span>desde a primeira colherada.</span></h2>
+                    <p>O Rei do Açaí Litoral é o lugar para quem procura uma combinação deliciosa de sabor e
+                        cremosidade.</p>
+                    <p>Escolha sua combinação favorita e aproveite seu momento com muito mais sabor.</p>
+                    <a href="#cardapio" class="button button-purple">Descubra o cardápio ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section section" id="cardapio">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">ESCOLHA SEU FAVORITO</span>
+                        <h2>Nosso <span>cardápio</span></h2>
+                        <p>Uma seleção de combinações para deixar seu dia mais gostoso.</p>
+                    </div>
+                    <span class="menu-decoration">♛</span>
+                </div>
+
+                <div class="filters">
+                    <button class="filter active" data-filter="todos">Todos</button>
+                    <button class="filter" data-filter="tradicional">Tradicionais</button>
+                    <button class="filter" data-filter="especial">Especiais</button>
+                </div>
+
+                <div class="products">
+                    <article class="product-card" data-category="tradicional">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí tradicional">
+                            <span class="product-tag">CLÁSSICO</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí Tradicional</h3>
+                            <p>O sabor clássico para quem ama açaí.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 15,00</strong>
+                                <button class="order-button" data-product="Açaí Tradicional">Pedir ↗</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="especial">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí com frutas">
+                            <span class="product-tag">ESPECIAL</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí Tropical</h3>
+                            <p>Açaí acompanhado de frutas fresquinhas.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 20,00</strong>
+                                <button class="order-button" data-product="Açaí Tropical">Pedir ↗</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="especial">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí especial com frutas">
+                            <span class="product-tag">MAIS SABOR</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí Supreme</h3>
+                            <p>Uma combinação especial para surpreender.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 25,00</strong>
+                                <button class="order-button" data-product="Açaí Supreme">Pedir ↗</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="tradicional">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=85"
+                                alt="Sobremesa gelada com frutas">
+                            <span class="product-tag">DELICIOSO</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí com Morango</h3>
+                            <p>Uma combinação irresistível de sabores.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 22,00</strong>
+                                <button class="order-button" data-product="Açaí com Morango">Pedir ↗</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="menu-disclaimer">Cardápio e valores ilustrativos para demonstração. Consulte a loja para
+                    confirmar opções e preços.</p>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container cta-content">
+                <div>
+                    <span class="eyebrow">BATEU AQUELA VONTADE?</span>
+                    <h2>Seu próximo açaí<br>está a uma mensagem de distância.</h2>
+                    <p>Entre em contato e consulte as opções disponíveis.</p>
+                </div>
+                <a href="https://wa.me/5551991343319" target="_blank" rel="noopener" class="button button-yellow">Chamar
+                    no WhatsApp ↗</a>
+            </div>
+        </section>
+
+        <section class="contact section" id="contato">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow">FALE COM A GENTE</span>
+                    <h2>Vamos deixar seu dia mais <span>gostoso?</span></h2>
+                    <p>Entre em contato para consultar o cardápio e fazer seu pedido.</p>
+                    <a href="https://wa.me/5551991343319" target="_blank" rel="noopener"
+                        class="button button-purple">Conversar pelo WhatsApp ↗</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div><strong>Onde estamos</strong>
+                            <p>Tramandaí – RS<br>Confirme o endereço com a loja.</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📱</span>
+                        <div><strong>WhatsApp</strong>
+                            <p>(51) 99134-3319</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📸</span>
+                        <div><strong>Instagram</strong>
+                            <p>Consulte o perfil oficial da loja.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo footer-logo"><span class="logo-icon">♛</span><span>REI DO AÇAÍ
+                    <small>LITORAL</small></span></a>
+            <p>Um reino de sabor em cada colherada. 💜</p>
+            <small>© <span id="year"></span> Rei do Açaí Litoral. Todos os direitos reservados.</small>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5551991343319" target="_blank" rel="noopener" class="whatsapp-float"
+        aria-label="Falar pelo WhatsApp">◉</a>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
